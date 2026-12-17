@@ -1,0 +1,6 @@
+{
+  "name": "AttendEase – Smart Student Attendance Management System",
+  "description": "Smart college attendance management platform for students, faculty, and administrators with subject-wise analytics, attendance calculator, leave workflows, and calendar tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
